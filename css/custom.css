@@ -102,3 +102,44 @@
   position: sticky;
   top: 0;
 }
+
+
+@media screen and (max-width:767px){
+    .form_banner_area{
+        margin-top: 110px !important;
+    }
+    .form_banner_area {
+        background: url(../img/home-slider/slider-9.jpg) no-repeat scroll center center;
+        background-size: cover;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    .company_item {
+        max-width: 100%;
+
+        margin: 0px auto 30px;
+    }
+    .mobile-logo-headings h4{
+        font-size: 16px;
+        color: white;
+        margin-bottom: 0px;
+    }
+    .header_menu >nav{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .header_area.menu_eight + row, .header_area.menu_eight + div, .header_area.menu_eight + section {
+        margin-top: 110px !important;
+    }
+    .company_text .more_btn {
+        padding: 8px;
+        background: #302C38;
+        width: 100%;
+        margin-top: 10px;
+        display: inline-block;
+        color: white;
+        border-radius: 8px;
+        text-decoration: none;
+    }
+}

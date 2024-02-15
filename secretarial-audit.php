@@ -12,7 +12,7 @@ include 'header.php';
         <div class="container">
             <ul class="nav">
                 <li><a href="index.php">Home</a></li>
-                <li class="active"><a href="career.html">Secretarial Audit </a></li>
+                <li class="active"><a href="#">Secretarial Audit </a></li>
             </ul>
         </div>
     </div>

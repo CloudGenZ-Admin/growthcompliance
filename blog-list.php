@@ -12,8 +12,8 @@ include 'header.php';
     <div class="breadcrumb_bottom">
         <div class="container">
             <ul class="nav">
-                <li><a href="index.html">Advotis</a></li>
-                <li class="active"><a href="blog-grid.html">Blog Gird</a></li>
+                <li><a href="index.php">Home</a></li>
+                <li class="active"><a href="#">Blog Gird</a></li>
             </ul>
         </div>
     </div>

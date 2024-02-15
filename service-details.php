@@ -145,16 +145,16 @@ include 'header.php';
             <div class="col-lg-3">
                 <aside class="menu_widget">
                     <ul class="nav flex-column">
-                        <li class="active"><a href="financial.html">Banking & Financial</a></li>
-                        <li><a href="automobile.html">Automobiles</a></li>
-                        <li><a href="chemical.html">Chemicals</a></li>
-                        <li><a href="consumer.html">Consumer Good & Retails</a></li>
-                        <li><a href="education.html">Education</a></li>
-                        <li><a href="goods.html">Engineerning Goods</a></li>
-                        <li><a href="health.html">Health & Pharmaceuticals</a></li>
-                        <li><a href="construction.html">Infrastructure & Constructions</a></li>
-                        <li><a href="metals.html">Metals</a></li>
-                        <li><a href="other.html">others</a></li>
+                        <li class="active"><a href="#">Banking & Financial</a></li>
+                        <li><a href="#">Automobiles</a></li>
+                        <li><a href="#">Chemicals</a></li>
+                        <li><a href="#">Consumer Good & Retails</a></li>
+                        <li><a href="#">Education</a></li>
+                        <li><a href="#">Engineerning Goods</a></li>
+                        <li><a href="#">Health & Pharmaceuticals</a></li>
+                        <li><a href="#">Infrastructure & Constructions</a></li>
+                        <li><a href="#">Metals</a></li>
+                        <li><a href="#">others</a></li>
                     </ul>
                 </aside>
                 <div class="story_left_sidebar">

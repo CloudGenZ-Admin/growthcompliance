@@ -1,3 +1,4 @@
+
 /*----------------------------------------------------
 @File: Default Styles
 @Author: Rocky Ahmed
@@ -10355,14 +10356,14 @@ button:focus {
 }
 
 .ab_widget img {
-  margin-bottom: 20px;
+  margin-bottom: 10px;
 }
 
 .ab_widget p {
   font-size: 14px;
   color: #8b8b8b;
   line-height: 26px;
-  margin-bottom: 18px;
+  margin-bottom: 20px;
 }
 
 .ab_widget h6 {
@@ -10374,7 +10375,7 @@ button:focus {
   margin-bottom: 10px;
 }
 
-.ab_widget a {
+.a {
   font-size: 18px;
   color: #111;
   font-family: "Open Sans", sans-serif;
@@ -10382,7 +10383,7 @@ button:focus {
 }
 
 .f_title {
-  margin-bottom: 30px;
+  margin-bottom: 20px;
 }
 
 .f_title h3 {
@@ -10425,7 +10426,7 @@ button:focus {
 .link_widget .nav {
   display: inline-block;
   width: calc(100% / 2);
-  float: left;
+  float:left;
   overflow: hidden;
 }
 
@@ -10451,71 +10452,30 @@ button:focus {
   font-weight: normal;
 }
 
-.news_widget .input-group {
-  margin-bottom: 28px;
+.news_widget p {
+  font-size: 14px;
+  color: #8b8b8b;
+  line-height: 26px;
+  margin-bottom: 18px;}
+
+.news_widget h6 {
+  font-size: 16px;
+  color: #bababa;
+  font-family: "Open Sans", sans-serif;
+  font-weight: bold;
+  font-style: italic;
+  margin-bottom: 10px;
 }
 
-.news_widget .input-group input {
-  height: 45px;
-  background: #fff;
-  border-color: #eaeaeb;
-  border-radius: 3px;
-  padding: 0px 20px;
-  outline: none;
-  -webkit-box-shadow: none;
-  box-shadow: none;
-  border-right: 0px;
-  font-size: 14px;
+.news_widget a {
+  font-size: 18px;
+  color: #111;
   font-family: "Open Sans", sans-serif;
   font-weight: normal;
-  color: #838486;
 }
 
-.news_widget .input-group input.placeholder {
-  font-size: 14px;
-  font-family: "Open Sans", sans-serif;
-  font-weight: normal;
-  color: #838486;
-}
 
-.news_widget .input-group input:-moz-placeholder {
-  font-size: 14px;
-  font-family: "Open Sans", sans-serif;
-  font-weight: normal;
-  color: #838486;
-}
 
-.news_widget .input-group input::-moz-placeholder {
-  font-size: 14px;
-  font-family: "Open Sans", sans-serif;
-  font-weight: normal;
-  color: #838486;
-}
-
-.news_widget .input-group input::-webkit-input-placeholder {
-  font-size: 14px;
-  font-family: "Open Sans", sans-serif;
-  font-weight: normal;
-  color: #838486;
-}
-
-.news_widget .input-group .input-group-append {
-  margin: 0px;
-}
-
-.news_widget .input-group .input-group-append .btn {
-  background: #111;
-  color: #fff;
-  width: 54px;
-  border: none;
-  outline: none !important;
-  -webkit-box-shadow: none !important;
-  box-shadow: none !important;
-  height: 45px;
-  padding: 0px;
-  text-align: center;
-  line-height: 45px;
-}
 
 .news_widget .nav li {
   margin-right: 13px;

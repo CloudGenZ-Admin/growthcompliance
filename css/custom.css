@@ -31,10 +31,21 @@
 .left_side a img{
     width: 60px;
 }
+.left_side_footer a img{
+    width: 40px;
+}
+
 .left_side a span{
     color: #111;
     font-weight: 700;
     font-size: 27px;
+}
+.left_side_footer a span{
+    color: #111;
+    font-weight: 700;
+    font-size: 17px;
+    
+    
 }
 .about_process{
     padding-top: 30px;

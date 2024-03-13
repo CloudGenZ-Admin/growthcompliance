@@ -29,7 +29,12 @@ include 'header.php';
                         <img class="img-fluid" src="https://www.caclubindia.com/img/preview/custom/20210227091352_technology.jpg" alt="">
                         <h3>RBI and FEMA Compliances</h3>
 
-
+<p>
+Our specialized services cater to the establishment of Branch Offices (BO), Liaison Offices (LO), Project Offices (PO), or any other place of business in India for foreign entities. We navigate the intricacies of obtaining approvals under the Foreign Direct Investment (FDI) Policy, offering advisory services to Non-Resident Indians on investments in India and the repatriation of investments and returns. Our expertise extends to the preparation and filing of the Annual Return on Foreign Assets & Liabilities (FLA Return) with the Reserve Bank of India. We ensure seamless compliances related to the issue and transfer of shares (CFC-GPR and CFC-TRS) to Non-Residents, including Non-Banking Financial Company (NBFC) compliances, be it event-based, one-time, or annual. With a focus on precision, we facilitate the obtainment of necessary approvals from the Reserve Bank of India (RBI) and offer advisory services on legal and procedural matters falling under the Foreign Exchange Management Act (FEMA).
+</p>
+<h5>
+                        Under RBI and FEMA Compliances we cover
+                        </h5>
                         <ul class="features-list">
                             <li>
                                 Establishment of Branch Office (BO)/ Liaison Office (LO)/ Project

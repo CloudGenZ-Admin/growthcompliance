@@ -2981,6 +2981,7 @@ button:focus {
   font-weight: normal;
   color: rgba(255, 255, 255, 0.5);
   margin-bottom: 38px;
+  text-align: justify;
 }
 
 .effective_area .right_img {
@@ -4061,6 +4062,7 @@ button:focus {
 
 .testi_item p {
   margin-bottom: 28px;
+  text-align: justify;
 }
 
 .testi_item p span {
@@ -6910,6 +6912,7 @@ button:focus {
 
 .investor_right_text p {
   margin-bottom: 30px;
+  text-align: justify;
 }
 
 .investor_right_text .main_btn {
@@ -8060,6 +8063,7 @@ button:focus {
 
 .automobile_sector p {
   margin-bottom: 30px;
+  text-align: justify;
 }
 
 .automobile_sector p:last-child {
@@ -10315,6 +10319,7 @@ button:focus {
 
 .footer_area.footer_two .ab_widget p {
   color: #fff;
+  text-align: justify;
 }
 
 .footer_area.footer_two .ab_widget h6 {
@@ -10364,6 +10369,7 @@ button:focus {
   color: #8b8b8b;
   line-height: 26px;
   margin-bottom: 20px;
+  text-align: justify;
 }
 
 .ab_widget h6 {
@@ -10547,3 +10553,15 @@ button:focus {
 /*---------------------------------------------------- */
 
 /*# sourceMappingURL=style.css.map */
+
+/* khush */
+.welcome{
+  font-size: 40px;
+}
+
+
+.logo_part .left_side a span{
+  position: relative;
+  top: 12px;
+
+}

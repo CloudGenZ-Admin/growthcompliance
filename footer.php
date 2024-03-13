@@ -9,7 +9,7 @@
    							<a href="index.php"><img src="img/logonew.png" alt="logo">
    								<span>Growth Associates Pvt Ltd</span></a>
    						</div>
-   		<p>Welcome to Growth Associates, where our team of dedicated Chartered Accountants is committed to delivering top-notch financial and advisory services tailored to your unique needs.</p>
+   		<p>Welcome to Growth Associates, where our team of Company Secretaries is committed to delivering top-notch financial and advisory services tailored to your unique requirements.</p>
    					</aside>
    				</div>
    				<div class="col-lg-5 col-sm-8">
@@ -42,17 +42,17 @@
    							<h3>Address</h3>
    							<span></span>
    						</div>
-						   <p>"Shakun", 87, Toshniwal Layout,<br> Murtizapur Road, Akola - 444004</p>
+						   <p>"Shakun", 87, Toshniwal Layout,<br> Murtizapur Road, Akola - 444001</p>
    						<h6>Talk to an expert </h6>
    						<a href="tel:18004567890"> +91 - 9403000998</a>
-						   <p class="tel"><h6>Email:</h6> <a href="mailto:himanshu@growthcompliance.com ">himanshu@growthcompliance.com </a></p>
+						   <p class="tel"><h6>Email:</h6> <a href="mailto:info@growthcompliance.com ">info@GrowthCompliance.com </a></p>
 
-   						<ul class="nav">
+   						<!-- <ul class="nav">
    							<li><a href="#"><i class="fa fa-facebook"></i></a></li>
    							<li><a href="#"><i class="fa fa-linkedin"></i></a></li>
    							<li><a href="#"><i class="fa fa-twitter"></i></a></li>
    							<li><a href="#"><i class="fa fa-google-plus"></i></a></li>
-   						</ul>
+   						</ul> -->
    					</aside>
    				</div>
    			</div>
@@ -60,15 +60,13 @@
    	</div>
    	<div class="footer_bottom">
    		<div class="container">
-   			<div class="justify-content-between d-flex">
-   				<div class="left">
+   			<div class="justify-content-between d-flex text-center w-100">
+   				<div class="left w-100">
    					<p> © Copyright Growth Associates Pvt Ltd <script>
    							document.write(new Date().getFullYear());
    						</script> . All right reserved.</p>
    				</div>
-   				<div class="right">
-   					<p>Created by <a href="#"></a></p>
-   				</div>
+   				
    			</div>
    		</div>
    	</div>

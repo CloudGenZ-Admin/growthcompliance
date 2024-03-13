@@ -7,10 +7,9 @@ include 'header.php';
         <div class="row ">
             <div class="col-lg-8">
                 <div class="form_banner_text ml-0">
-                    <h2>Welcome To <br /><a href="#"> Growth Associates Private Limited</a></h2>
+                    <h2><span class="welcome">Welcome to</span> <br /><a href="#"> Growth Associates Private Limited</a></h2>
                     <p>
-                        Growth Associates Private Limited provides services such Incorporation of Business, Services under Companies Act.
-
+                        Your trusted partner for all legal and compliance requirements.
                     </p>
 
                 </div>
@@ -144,7 +143,8 @@ Growth Associates specializes in comprehensive business incorporation services, 
                     <h3>About Us</h3>
 
                     <p>
-                        Welcome to Growth Associates, where our team of dedicated Chartered Accountants is committed to delivering top-notch financial and advisory services tailored to your unique needs. With a wealth of experience and expertise, we offer a comprehensive range of services to individuals, businesses, and organizations alike. Our mission is simple: to provide excellence in every aspect of our service, assisting our clients in achieving their financial goals and thriving in today's dynamic business landscape.
+                        Welcome to Growth Associates, where our team of Company Secretaries is committed to delivering top-notch financial and advisory services tailored to your unique requirements. With rich and diverse experience, and subject matter expertise, we offer a comprehensive range of services to individuals, businesses, and organizations alike.
+                        Our mission is simple: to provide excellence in every aspect of our service, assisting our clients in achieving their business goals and thriving in today's dynamic business landscape.
                     </p>
                     <p>
                         At Growth Associates, we understand the importance of collaboration. That's why we work closely with our clients to gain a deep understanding of their goals and challenges. By forging strong relationships built on trust, integrity, and professionalism, we are able to deliver innovative solutions that address their specific needs and add significant value to their business operations.

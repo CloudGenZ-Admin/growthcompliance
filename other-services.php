@@ -28,8 +28,32 @@ include 'header.php';
                     <div class="automobile_sector">
                         <img class="img-fluid" src="img/company/company-4.jpg" alt="">
                         <h3>Other Services</h3>
+                        <p>
+                            At Growth Associates, our comprehensive corporate services cover diverse aspects. This includes the meticulous preparation
+                            and alteration of Memorandum and Articles of Association. We guide companies
+                            through the seamless shifting of their registered office, whether within the local limits of the same City,
+                            Town, and Village, within the same State but under different ROC, or from one State to another.
+                        </p>
+                        <p>
+
+                            Our services extend to facilitating the application for an extension
+                            in the time for holding the Annual General Meeting. We provide expert advisory on
+                            Corporate Social Responsibility-related aspects, and manage crucial processes such as
+                            the appointment, re-appointment, resignation, and removal of Statutory Auditors, Executive,
+                            Non-Executive, and Independent Directors.
+                        </p>
+                        <p>
+                            Further, we offer strategic counsel on loans and advances by Private Companies, oversee the appointment of Managing Director, Whole-time Director, or Manager, and ensure approval of managerial remuneration. Additionally, we guide in the setting-up and registration of Branch Offices for Foreign Companies and assist in the striking off of companies. Our holistic approach ensures that companies navigate these complexities with precision and regulatory compliance.
 
 
+
+
+
+                        </p>
+
+                        <h5>
+                            Under Other Services we cover
+                        </h5>
                         <ul class="features-list">
                             <li>
                                 Preparation and Alteration of Memorandum and Articles of Association.

@@ -6,28 +6,43 @@
     <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <link rel="icon" href="img/favicon.png" type="image/png">
-    <title>Advotis</title>
+    <link rel="icon" href="img/logonew.png" type="image/png">
+    <title>Growth Associates</title>
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/font-awesome.min.css">
-    <link rel="stylesheet" href="vendors/flaticon/flaticon.css">
-    <link rel="stylesheet" href="vendors/linearicons/style.css">
-    <link rel="stylesheet" href="vendors/stroke-icon/style.css">
     <!-- Rev slider css -->
-    <link href="vendors/revolution/css/settings.css" rel="stylesheet">
-    <link href="vendors/revolution/css/layers.css" rel="stylesheet">
-    <link href="vendors/revolution/css/navigation.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css?v=1.3">
+    <!-- Rev slider css -->
+    <link rel="stylesheet" href="css/font-awesome.min.css?v=1.3">
+    <!-- Rev slider css -->
+    <link rel="stylesheet" href="vendors/flaticon/flaticon.css?v=1.3">
+    <!-- Rev slider css -->
+    <link rel="stylesheet" href="vendors/linearicons/style.css?v=1.3">
+    <!-- Rev slider css -->
+    <link rel="stylesheet" href="vendors/stroke-icon/style.css?v=1.3">
+    <!-- Rev slider css -->
+    <!-- Rev slider css -->
+    <link href="vendors/revolution/css/settings.css?v=1.3" rel="stylesheet">
+    <!-- Rev slider css -->
+    <link href="vendors/revolution/css/layers.css?v=1.3" rel="stylesheet">
+    <!-- Rev slider css -->
+    <link href="vendors/revolution/css/navigation.css?v=1.3" rel="stylesheet">
     <!-- Extra Plugin CSS -->
-    <link rel="stylesheet" href="vendors/nice-selector/css/nice-select.css">
-    <link rel="stylesheet" href="vendors/owl-carousel/assets/owl.carousel.min.css">
-    <link href="vendors/popup/magnific-popup.css" rel="stylesheet">
-    <link href="vendors/nice-selector/css/nice-select.css" rel="stylesheet">
+    <!-- Rev slider css -->
+    <link rel="stylesheet" href="vendors/nice-selector/css/nice-select.css?v=1.3">
+    <!-- Rev slider css -->
+    <link rel="stylesheet" href="vendors/owl-carousel/assets/owl.carousel.min.css?v=1.3">
+    <!-- Rev slider css -->
+    <link href="vendors/popup/magnific-popup.css?v=1.3" rel="stylesheet">
+    <!-- Rev slider css -->
+    <link href="vendors/nice-selector/css/nice-select.css?v=1.3" rel="stylesheet">
 
     <!-- main css -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/custom.css">
+    <!-- Rev slider css -->
+    <link rel="stylesheet" href="css/style.css?v=1.3">
+    <!-- Rev slider css -->
+    <link rel="stylesheet" href="css/responsive.css?v=1.3">
+    <!-- Rev slider css -->
+    <link rel="stylesheet" href="css/custom.css?v=1.3">
 </head>
 
 <body>
@@ -82,22 +97,14 @@
 
 
                     <div class="right_side">
-                        <div class="media">
-                            <div class="d-flex">
-                                <i class="icon icon-Pointer"></i>
-                            </div>
-                            <div class="media-body">
-                                <h4>"Shakun", 87, Toshniwal Layout,</h4>
-                                <p> Murtizapur Road, Akola - 444004 </p>
-                            </div>
-                        </div>
+                     
                         <div class="media">
                             <div class="d-flex">
                                 <i class="icon icon-email"></i>
                             </div>
                             <div class="media-body">
                                 <h4>Email</h4>
-                                <p>himanshu@growthcompliance.com</p>
+                                <p>info@GrowthCompliance.com</p>
                             </div>
                         </div>
                     </div>

@@ -32,9 +32,8 @@ include 'header.php';
 
                     <div class="about-contents">
                         <p>
-                            Welcome to Growth Associates, where our team of dedicated Chartered Accountants is committed to delivering top-notch financial and advisory services tailored to your unique needs. With a wealth of experience and expertise, we offer a comprehensive range of services to individuals, businesses, and organizations alike. Our mission is simple: to provide excellence
-                            in every aspect of our service, assisting our clients
-                            in achieving their financial goals and thriving in today's dynamic business landscape.
+                            Welcome to Growth Associates, where our team of Company Secretaries is committed to delivering top-notch financial and advisory services tailored to your unique requirements. With rich and diverse experience, and subject matter expertise, we offer a comprehensive range of services to individuals, businesses, and organizations alike.
+                            Our mission is simple: to provide excellence in every aspect of our service, assisting our clients in achieving their business goals and thriving in today's dynamic business landscape.
                         </p>
 
                         <p>
@@ -51,7 +50,7 @@ include 'header.php';
 
                         </p>
                     </div>
-                
+
                 </div>
             </div>
         </div>
@@ -64,20 +63,45 @@ include 'header.php';
             <div class="col-lg-5">
                 <h2>Our Dedicated Team</h2>
             </div>
-         
+
         </div>
         <div class="row tema_inner">
+
             <div class="testi_item">
 
                 <p>
-                    <b>Sanjay Sarda </b>is alumni of IIT Kharagpur and IIM Ahmedabad with over 29 years of
+                    <b> Himanshu Unadkat</b> is a Director, Growth Associates Private Limited and a Company
+                    Secretary with over four years of professional experience in corporate governance,
+                    compliance, and legal matters. Adept at providing strategic counsel to senior
+                    management, ensuring regulatory compliance, and facilitating effective corporate
+                    decision-making. Demonstrated expertise in managing board meetings, drafting legal
+                    documents, and streamlining corporate processes. Known for excellent organizational
+                    skills, meticulous attention to detail, and a strong commitment to upholding the highest
+                    ethical standards. In his education, he has done Masters in Law, Bachelors in Law and
+                    Bachelors in Business Administration
+                </p>
+                <div class="media">
+                    <div class="d-flex">
+                        <img src="https://beforeigosolutions.com/wp-content/uploads/2021/12/dummy-profile-pic-300x300-1.png" alt="">
+                    </div>
+                    <div class="media-body">
+                        <h4>Himanshu Unadkat </h4>
+                        <p>Director, Growth Associates Private Limited</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testi_item">
+
+                <p>
+                    <b>Sanjay Sarda </b>is alumni of IIT Kharagpur and IIM Ahmedabad with over 30 years of
                     working experience in India and USA, which includes multiple entrepreneurial stints
                     and diverse consulting responsibilities. He is a Certified Corporate Director by IICA
                     and IOD and one of the first few individuals in India to qualify to be an Independent
                     Director. He is also serving diverse set of businesses and HNIs in the capacity of virtual
                     CEO, helping them in providing solutions for critical challenges, decision making and
                     business strategy. Sanjay is also an Independent Director on the board of Suyog
-                    Telematics Limited, a BSE listed company. </p>
+                    Telematics Limited, a BSE listed company.
+                </p>
                 <p>
 
                     Earlier, he was associated with many multinationals like, Monsanto, Procter and
@@ -104,9 +128,9 @@ include 'header.php';
             <div class="testi_item">
 
                 <p>
-                   <b>
-                   jimish Kapadia
-                   </b> is the Director of Growth Sense Pvt Ltd (www.growth-sense.com) - the
+                    <b>
+                        jimish Kapadia
+                    </b>is a Co-Founder and Director, Growth Sense Group - the
                     Vibrant Ecosystem for startups and Co- founder of Growth91 (www.growth91.com) -
                     The Startup Marketplace. Jimish is an active angel investor and very well connected in
                     the banking & startup community. In his earlier roles, he was a Senior Director, Asia
@@ -122,34 +146,11 @@ include 'header.php';
                     </div>
                     <div class="media-body">
                         <h4>Jimish Kapadia</h4>
-                        <p> Director of Growth Sense Pvt Ltd</p>
+                        <p>Co-Founder and Director, Growth Sense Group</p>
                     </div>
                 </div>
             </div>
 
-            <div class="testi_item">
-
-                <p>
-                   <b> Himanshu Unadkat</b> is a Director of Growth Associates Private Limited and a Company
-                    Secretary with over four years of professional experience in corporate governance,
-                    compliance, and legal matters. Adept at providing strategic counsel to senior
-                    management, ensuring regulatory compliance, and facilitating effective corporate
-                    decision-making. Demonstrated expertise in managing board meetings, drafting legal
-                    documents, and streamlining corporate processes. Known for excellent organizational
-                    skills, meticulous attention to detail, and a strong commitment to upholding the highest
-                    ethical standards. In his education, he has done Masters in Law, Bachelors in Law and
-                    Bachelors in Business Administration
-                </p>
-                <div class="media">
-                    <div class="d-flex">
-                        <img src="https://beforeigosolutions.com/wp-content/uploads/2021/12/dummy-profile-pic-300x300-1.png" alt="">
-                    </div>
-                    <div class="media-body">
-                        <h4>Himanshu Unadkat </h4>
-                        <p>Director of Growth Associates Private Limited</p>
-                    </div>
-                </div>
-            </div>
         </div>
     </div>
 </section>

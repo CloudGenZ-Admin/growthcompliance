@@ -26,26 +26,20 @@ include 'header.php';
             <div class="col-lg-7">
                 <form class="row call_back_form" action="#" method="post" id="contactForm" novalidate="novalidate">
                     <div class="form-group col-lg-6">
-                        <input type="text" class="form-control" id="name" name="name" placeholder="Username">
+                        <input type="text" class="form-control" id="name" name="name" placeholder="Name*" required>
                     </div>
                     <div class="form-group col-lg-6">
-                        <input type="email" class="form-control" id="email" name="email" placeholder="Email address">
+                        <input type="email" class="form-control" id="email" name="email" placeholder="Email address*" required>
                     </div>
                     <div class="form-group col-md-6">
-                        <input type="text" class="form-control" id="number" name="number" placeholder="Phone">
+                        <input type="text" class="form-control" id="number" name="number" placeholder="Mobile*" required>
                     </div>
                     <div class="form-group col-md-6">
-                        <input type="text" class="form-control" id="company" name="company" placeholder="Company">
+                        <input type="text" class="form-control" id="company" name="company" placeholder="Company*">
                     </div>
+          
                     <div class="form-group col-md-12">
-                        <select class="discuss">
-                            <option value="1">Subject</option>
-                            <option value="2">Subject 02</option>
-                            <option value="3">Subject 03</option>
-                        </select>
-                    </div>
-                    <div class="form-group col-md-12">
-                        <textarea class="form-control" name="message" id="message" rows="1" placeholder="Message"></textarea>
+                        <textarea class="form-control" name="message" id="message" rows="1" placeholder="Message*"></textarea>
                     </div>
                     <div class="form-group col-md-4">
                         <button type="submit" value="submit" class="btn submit_btn form-control">Submit Now</button>
@@ -56,9 +50,9 @@ include 'header.php';
                 <div class="address_area">
                     <address class="address_text">
                         <p class="add">Regd Office:</p>
-                        <p>"Shakun", 87, Toshniwal Layout, Murtizapur Road, Akola - 444004</p>
+                        <p>"Shakun", 87, Toshniwal Layout, Murtizapur Road, Akola - 444001</p>
                         <p class="tel">Phone: <a href="tel:9403000998"> +91 - 9403000998</a></p>
-                        <p class="tel">email: <a href="mailto:himanshu@growthcompliance.com ">himanshu@growthcompliance.com </a></p>
+                        <p class="tel">email: <a href="mailto:himanshu@growthcompliance.com ">info@GrowthCompliance.com </a></p>
                     </address>
                  
                 </div>

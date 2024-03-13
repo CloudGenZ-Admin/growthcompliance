@@ -29,7 +29,14 @@ include 'header.php';
                         <img class="img-fluid" src="https://www.99acres.com/microsite/articles/files/2020/03/National-Company-Law-Tribunal.jpg" alt="">
                         <h3>Matters relating to NCLT</h3>
 
+                        <p>
+                            Our specialized services encompass a range of critical corporate processes. This includes managing Reduction of Share Capital for companies, facilitating smooth transitions through Change in Financial Year, and overseeing the intricate process of Conversion from a Public Company to a Private Company. Additionally, we navigate the complexities of compounding various offences under the Companies Act, 2013, ensuring compliance with legal requirements. Further, our expertise extends to assisting companies in the voluntary revision of Financial Statements or Board's Report through meticulous application processes. With a focus on efficiency and regulatory adherence, we guide businesses through these multifaceted corporate procedures.
 
+
+                        </p>
+                        <h5>
+                            Under Matters relating to NCLT we cover
+                        </h5>
                         <ul class="features-list">
                             <li>
                                 Reduction of Share Capital of the Company

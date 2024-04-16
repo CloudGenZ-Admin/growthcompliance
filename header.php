@@ -83,7 +83,7 @@
                     <div class="left_side">
                         <h6><i class="fa fa-phone"></i>Need any help? Talk to expert : <a href="tel:9403000998"> +91 - 9403000998</a></h6>
                     </div>
-                 
+
                 </div>
             </div>
         </div>
@@ -97,7 +97,7 @@
 
 
                     <div class="right_side">
-                     
+
                         <div class="media">
                             <div class="d-flex">
                                 <i class="icon icon-email"></i>
@@ -119,7 +119,7 @@
                     </button>
                     <div class="mobile-logo-headings d-sm-none">
                         <h4>
-                        Growth Associates Private Limited
+                            Growth Associates Private Limited
                         </h4>
                     </div>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
@@ -137,18 +137,20 @@
                                 <a class="dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Our Services</a>
 
                                 <ul class="dropdown-menu">
-                                    <li><a href="incorporation-of-business.php">Incorporation of Business</a></li>
+                                    <li><a href="Corporate Secretarial Services.php">Corporate Secretarial Services</a></li>
 
 
-                                    <li><a href="rbi-and-fema-compliances.php">RBI and FEMA Compliances</a></li>
-                                    <li><a href="secretarial-audit.php">Secretarial Audit </a></li>
-                                    <li><a href="matters-related-to-nclt.php">Matters relating to NCLT</a></li>
-                                    <li><a href="service-under-companies-act.php">Services under Companies Act</a></li>
+                                    <li><a href="Securities Law.php">Securities Law</a></li>
+                                    <li><a href="FEMA.php">FEMA</a></li>
+                                    <li><a href="Business Advisory Services.php">Business Advisory Services</a></li>
+                                    <li><a href="RERA Advisory.php">RERA Advisory</a></li>
+                                    <li><a href="Legal.php">Legal</a></li>
+                                    <li><a href="Accouting & Taxation.php">Accouting & Taxation</a></li>
                                     <li><a href="other-services.php">Other Services</a></li>
-
-
                                 </ul>
                             </li>
+
+
                             <li class="dropdown submenu">
                                 <a href="contactus.php" class="dropdown-toggle">Contact Us</a>
 

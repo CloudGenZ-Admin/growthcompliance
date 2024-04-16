@@ -26,7 +26,7 @@ include 'header.php';
             <div class="col-lg-9">
                 <div class="automobiles_inner pad_left_30">
                     <div class="automobile_sector">
-                        <img class="img-fluid" src="img/company/company-4.jpg" alt="">
+                        <img class="img-fluid" src="https://5.imimg.com/data5/SELLER/Default/2022/7/GX/IO/CA/22920417/corporate-law-and-secretarial-services-500x500.jpg" alt="">
                         <h3>Other Services</h3>
                         <p>
                             At Growth Associates, our comprehensive corporate services cover diverse aspects. This includes the meticulous preparation
@@ -56,53 +56,28 @@ include 'header.php';
                         </h5>
                         <ul class="features-list">
                             <li>
-                                Preparation and Alteration of Memorandum and Articles of Association.
-                            </li>
+                            Enrolling for Import-Export Code (IEC) and Legal Entity Identifier (LEI) registration.                            </li>
                             <li>
-                                Shifting of Registered Office of the Company:
-                            </li>
-                            <ul>
+                            Registrations and search report for Banks & Financial Institutions; National Company Law Tribunal, Regional Director; Registrar of Companies; Reserve Bank of India; Securities and Exchange Board of India.                            </li>
+                            
                                 <li>
-                                    Within the local limits of same City, Town and Village;
-                                </li>
+                                Assistance in obtaining Valuation reports                                </li>
                                 <li>
-                                    Within same State but under different ROC; and
-                                </li>
+                                Serving Demand Notices under IBC                                </li>
 
                                 <li>
-                                    From one State to another State
+                                Drafting of Information Memorandum
                                 </li>
-                            </ul>
+                         
                             <li>
 
-                                Application for extension in time for holding Annual General Meeting of the
-                                Company.
+                            Assistance to Interim Resolution Professional
                             </li>
                             <li>
-                                Advisory on Corporate Social Responsibility related aspects.
-                            </li>
+                            Support in various secretarial matters of Insolvency and Resolution Process                            </li>
                             <li>
-                                Appointment, Re-appointment, Resignation and Removal of Statutory Auditors of
-                                the Company.</li>
-                            <li>
-                                Appointment, Re-appointment, Resignation and Removal of Executive, NonExecutive and Independent Directors.
-                            </li>
-                            <li>
-                                Advisory on loans and advances by Private Company.
-                            </li>
-                            <li>
-                                Appointment of Managing Director, Whole-time Director or Manager and approval
-                                of Managerial Remuneration.
-                            </li>
-                            <li>
-                                Setting-up and Registration of Branch Office of a Foreign Company with Ministry of
-                                Corporate Affairs.
-                            </li>
-                            <li>
-                                Striking off of Companies.
-                            </li>
-
-
+                            POSH Training in workplace</li>
+                            
                         </ul>
                     </div>
 

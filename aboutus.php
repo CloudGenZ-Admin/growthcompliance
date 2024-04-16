@@ -32,8 +32,7 @@ include 'header.php';
 
                     <div class="about-contents">
                         <p>
-                            Welcome to Growth Associates, where our team of Company Secretaries is committed to delivering top-notch financial and advisory services tailored to your unique requirements. With rich and diverse experience, and subject matter expertise, we offer a comprehensive range of services to individuals, businesses, and organizations alike.
-                            Our mission is simple: to provide excellence in every aspect of our service, assisting our clients in achieving their business goals and thriving in today's dynamic business landscape.
+                            Welcome to Growth Associates, where our team of Company Secretaries, Lawyers and Tax Consultants are committed to deliver top-notch financial and advisory services tailored to your unique requirements. With rich and diverse experience, and subject matter expertise, we offer a comprehensive range of services to individuals, businesses, and organizations alike. Our mission is simple: to provide excellence in every aspect of our service, assisting our clients in achieving their business goals and thriving in today's dynamic business landscape
                         </p>
 
                         <p>
@@ -56,6 +55,120 @@ include 'header.php';
         </div>
     </div>
 </section>
+
+
+
+<!-- 
+<section class="effective_area effective_three">
+    <div class="effect_inner">
+    <div class="container">
+    <div class="row">
+        <div class="col">
+            <div class="effect_text_inner">
+                <div class="effect_text">
+                    <h3>OUR VALUES</h3>
+
+                    <p>
+                        At growth compliance, we believe in acting professionally. Doing business with integrity. Being Passionate and Determined. Upholding our clients' reputations as well as our own. Treating people and the environment with respect </p>
+                    <p>
+                        Acting in a socially responsible manner. Working together and thinking about the way we work. And above all, empowering ourselves and our stakeholders. </p>
+
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="right_img">
+                <img src="https://sharnscience.org/Files/Images/Values.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+    </div>
+</section>
+<section class="effective_area effective_four">
+    <div class="effect_inner">
+        <div class="left_text">
+            <div class="effect_text_inner">
+                <div class="effect_text">
+                    <h3>OUR MISSION</h3>
+
+                    <ul>
+                        <li>Be the premier provider of company secretarial services.</li>
+                        <li>Offer expert compliance solutions and corporate law advisory.</li>
+                        <li>Empower clients with comprehensive guidance and support.</li>
+                        <li>Focus on professionalism, integrity, and client satisfaction.</li>
+                        <li>Serve as trusted partners in navigating corporate governance complexities</li>
+                        <li>Enable clients to achieve strategic objectives with confidence.</li>
+                    </ul>
+
+
+                </div>
+            </div>
+        </div>
+        <div class="right_img">
+            <img src="https://life.futuregenerali.in/Content/images/about/mission.jpg" alt="">
+        </div>
+    </div>
+</section>
+
+ -->
+
+<section class="effective_area effective_three">
+    <div class="effect_inner">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8 text-family">
+                    <div class="effect_text_inner">
+                        <div class="effect_text">
+                            <h3>OUR VALUES</h3>
+                            <p>At growth compliance, we believe in acting professionally. Doing business with integrity. Being Passionate and Determined. Upholding our clients' reputations as well as our own. Treating people and the environment with respect.</p>
+                            <p>Acting in a socially responsible manner. Working together and thinking about the way we work. And above all, empowering ourselves and our stakeholders.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 content-image">
+                    <img src="https://sharnscience.org/Files/Images/Values.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="effective_area effective_four">
+    <div class="effect_inner">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-6 col-md-4 content-image">
+                    <img src="https://life.futuregenerali.in/Content/images/about/mission.jpg" alt="">
+                </div>
+                <div class="col-md-8 text-family">
+                    <div class="effect_text_inner">
+                        <div class="effect_text">
+                            <h3>OUR MISSION</h3>
+
+                            <ul>
+                                <li>Be the premier provider of company secretarial services.</li>
+                                <li>Offer expert compliance solutions and corporate law advisory.</li>
+                                <li>Empower clients with comprehensive guidance and support.</li>
+                                <li>Focus on professionalism, integrity, and client satisfaction.</li>
+                                <li>Serve as trusted partners in navigating corporate governance complexities</li>
+                                <li>Enable clients to achieve strategic objectives with confidence.</li>
+                            </ul>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
 
 <section class="our_team_area white_bg p_100 about-sections ">
     <div class="container">
@@ -151,6 +264,56 @@ include 'header.php';
                 </div>
             </div>
 
+            <div class="testi_item">
+
+                <p>
+                    <b>
+                        Devanshi Bhatia
+                    </b>is a Legal & Commercial , Growth Sense Group - the
+                    Vibrant Ecosystem for startups and Co- founder of Growth91 (www.growth91.com) -
+                    The Startup Marketplace. Jimish is an active angel investor and very well connected in
+                    the banking & startup community. In his earlier roles, he was a Senior Director, Asia
+                    Pacific at Buckzy Payments Inc, and President & Regional Head, Transaction Banking &
+                    Digital Banking across Corporate clients for West & South India at Yes Bank. Jimish is a
+                    Master of Commerce from the University of Gujarat and a PGDBA from Symbiosis. He
+                    brings with him over 20 years of experience in Banking across Yes Bank & ICICI Bank
+                </p>
+
+                <div class="media">
+                    <div class="d-flex">
+                        <img src="https://beforeigosolutions.com/wp-content/uploads/2021/12/dummy-profile-pic-300x300-1.png" alt="">
+                    </div>
+                    <div class="media-body">
+                        <h4>Devanshi Bhatia</h4>
+                        <p>Legal & Commercial, Growth Sense Group</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testi_item">
+
+                <p>
+                    <b>
+                        Jakshit Suchak
+                    </b>is a Tax Consultant, Growth Sense Group - the
+                    Vibrant Ecosystem for startups and Co- founder of Growth91 (www.growth91.com) -
+                    The Startup Marketplace. Jimish is an active angel investor and very well connected in
+                    the banking & startup community. In his earlier roles, he was a Senior Director, Asia
+                    Pacific at Buckzy Payments Inc, and President & Regional Head, Transaction Banking &
+                    Digital Banking across Corporate clients for West & South India at Yes Bank. Jimish is a
+                    Master of Commerce from the University of Gujarat and a PGDBA from Symbiosis. He
+                    brings with him over 20 years of experience in Banking across Yes Bank & ICICI Bank
+                </p>
+
+                <div class="media">
+                    <div class="d-flex">
+                        <img src="https://beforeigosolutions.com/wp-content/uploads/2021/12/dummy-profile-pic-300x300-1.png" alt="">
+                    </div>
+                    <div class="media-body">
+                        <h4>Jakshit Suchak</h4>
+                        <p>Tax Consultant, Growth Sense Group</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 </section>

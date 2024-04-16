@@ -67,6 +67,32 @@
 .effective_area.effective_two .effect_inner{
     padding: 50px 10px;
 }
+.effective_area.effective_three .effect_inner{
+    padding: 50px;
+}
+
+.effective_area.effective_four .effect_inner{
+    padding: 50px;
+    margin-top: 30px;
+}
+
+.effective_area.effective_three .text-family  p,h3{
+    color: white;
+    text-align: justify;
+}
+.effective_area.effective_four .text-family li  {
+    text-align: justify;
+    color: white;
+   
+}
+
+.effective_area.effective_four .text-family h3 {
+    text-align: justify;
+    color: white;
+    padding-left: 20px;
+   
+}
+
 .about-sections{
     padding-top: 40px !important;
     padding-bottom: 40px !important;
@@ -146,3 +172,6 @@
 /* .features-list{
     padding-left: 0px;
 } */
+
+
+

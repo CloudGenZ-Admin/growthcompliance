@@ -5,14 +5,14 @@ include 'header.php';
 <section class="breadcrumb_area">
     <div class="breadcrumb_top">
         <div class="container">
-            <h2>Matters relating to NCLT </h2>
+            <h2>Legal</h2>
         </div>
     </div>
     <div class="breadcrumb_bottom">
         <div class="container">
             <ul class="nav">
                 <li><a href="index.php">Home</a></li>
-                <li class="active"><a href="#">Matters relating to NCLT </a></li>
+                <li class="active"><a href="#">Legal </a></li>
             </ul>
         </div>
     </div>
@@ -27,7 +27,7 @@ include 'header.php';
                 <div class="automobiles_inner pad_left_30">
                     <div class="automobile_sector">
                         <img class="img-fluid" src="https://www.99acres.com/microsite/articles/files/2020/03/National-Company-Law-Tribunal.jpg" alt="">
-                        <h3>Matters relating to NCLT</h3>
+                        <h3>Legal</h3>
 
                         <p>
                             Our specialized services encompass a range of critical corporate processes. This includes managing Reduction of Share Capital for companies, facilitating smooth transitions through Change in Financial Year, and overseeing the intricate process of Conversion from a Public Company to a Private Company. Additionally, we navigate the complexities of compounding various offences under the Companies Act, 2013, ensuring compliance with legal requirements. Further, our expertise extends to assisting companies in the voluntary revision of Financial Statements or Board's Report through meticulous application processes. With a focus on efficiency and regulatory adherence, we guide businesses through these multifaceted corporate procedures.
@@ -39,18 +39,19 @@ include 'header.php';
                         </h5>
                         <ul class="features-list">
                             <li>
-                                Reduction of Share Capital of the Company
+                            Drafting of Agreements
                             </li>
                             <li>
-                                Change in Financial Year.
-                            </li>
+                            Drafting of share purchase/ shareholders agreement                           </li>
                             <li>
-                                Conversion of Public Company into Private Company.</li>
+                            Vetting of agreements</li>
                             <li>
-                                Compounding of various offences under Companies Act, 2013.</li>
+                            Deciding agreement</li>
                             <li>
-                                Application by Company for voluntary revision of Financial Statements or Board's
-                                Report. </li>
+                            Drafting on commercial agreements</li>
+                            <li>Employment Law Support</li>
+                            <li>Tech Contract Solutions</li>
+                            <li>Data Privacy Solutions</li>
 
 
                         </ul>

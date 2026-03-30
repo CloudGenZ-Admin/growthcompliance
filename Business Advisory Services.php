@@ -52,7 +52,7 @@ Mergers and Acquisitions (M&A): Advisors provide guidance and support for busine
 
                         </p>
                         <h5>
-                            Under Matters relating to NCLT we cover
+                            Under Business Advisory Services we cover
                         </h5>
                         <ul class="features-list">
                             <li>

@@ -34,6 +34,8 @@ include 'header.php';
                     <p>Bring to the table win-win survival strategies to ensure proactive domination. At the end of the day, going forward, a new normal that has evolved from generation X is on the runway heading towards a streamlined cloud solution. User generated content in real-time will have multiple touchpoints for offshoring. </p>
                 </div> -->
             </div>
+            </div>
+            <div class="row justify-content-center">
             <div class="col-lg-4 col-sm-12 col-12">
                 <div class="company_item">
                     <div class="company_img">

@@ -10,39 +10,39 @@
     <title>Growth Associates</title>
     <!-- Bootstrap CSS -->
     <!-- Rev slider css -->
-    <link rel="stylesheet" href="css/bootstrap.min.css?v=1.3">
+    <link rel="stylesheet" href="css/bootstrap.min.css?v=1.4">
     <!-- Rev slider css -->
-    <link rel="stylesheet" href="css/font-awesome.min.css?v=1.3">
+    <link rel="stylesheet" href="css/font-awesome.min.css?v=1.4">
     <!-- Rev slider css -->
-    <link rel="stylesheet" href="vendors/flaticon/flaticon.css?v=1.3">
+    <link rel="stylesheet" href="vendors/flaticon/flaticon.css?v=1.4">
     <!-- Rev slider css -->
-    <link rel="stylesheet" href="vendors/linearicons/style.css?v=1.3">
+    <link rel="stylesheet" href="vendors/linearicons/style.css?v=1.4">
     <!-- Rev slider css -->
-    <link rel="stylesheet" href="vendors/stroke-icon/style.css?v=1.3">
+    <link rel="stylesheet" href="vendors/stroke-icon/style.css?v=1.4">
     <!-- Rev slider css -->
     <!-- Rev slider css -->
-    <link href="vendors/revolution/css/settings.css?v=1.3" rel="stylesheet">
+    <link href="vendors/revolution/css/settings.css?v=1.4" rel="stylesheet">
     <!-- Rev slider css -->
-    <link href="vendors/revolution/css/layers.css?v=1.3" rel="stylesheet">
+    <link href="vendors/revolution/css/layers.css?v=1.4" rel="stylesheet">
     <!-- Rev slider css -->
-    <link href="vendors/revolution/css/navigation.css?v=1.3" rel="stylesheet">
+    <link href="vendors/revolution/css/navigation.css?v=1.4" rel="stylesheet">
     <!-- Extra Plugin CSS -->
     <!-- Rev slider css -->
-    <link rel="stylesheet" href="vendors/nice-selector/css/nice-select.css?v=1.3">
+    <link rel="stylesheet" href="vendors/nice-selector/css/nice-select.css?v=1.4">
     <!-- Rev slider css -->
-    <link rel="stylesheet" href="vendors/owl-carousel/assets/owl.carousel.min.css?v=1.3">
+    <link rel="stylesheet" href="vendors/owl-carousel/assets/owl.carousel.min.css?v=1.4">
     <!-- Rev slider css -->
-    <link href="vendors/popup/magnific-popup.css?v=1.3" rel="stylesheet">
+    <link href="vendors/popup/magnific-popup.css?v=1.4" rel="stylesheet">
     <!-- Rev slider css -->
-    <link href="vendors/nice-selector/css/nice-select.css?v=1.3" rel="stylesheet">
+    <link href="vendors/nice-selector/css/nice-select.css?v=1.4" rel="stylesheet">
 
     <!-- main css -->
     <!-- Rev slider css -->
-    <link rel="stylesheet" href="css/style.css?v=1.3">
+    <link rel="stylesheet" href="css/style.css?v=1.4">
     <!-- Rev slider css -->
-    <link rel="stylesheet" href="css/responsive.css?v=1.3">
+    <link rel="stylesheet" href="css/responsive.css?v=1.4">
     <!-- Rev slider css -->
-    <link rel="stylesheet" href="css/custom.css?v=1.3">
+    <link rel="stylesheet" href="css/custom.css?v=1.4">
 </head>
 
 <body>

@@ -47,7 +47,7 @@ include 'header.php';
 
                         </p>
                         <h5>
-                            Under RBI and FEMA Compliances we cover
+                             Under Securities Law we cover
                         </h5>
                         <ul class="features-list">
                             <li>

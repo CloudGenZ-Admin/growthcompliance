@@ -51,7 +51,7 @@ include 'header.php';
                         </ul>
                         </p>
                         <h5>
-                            Under Incorporation of Business we cover
+                               Under Corporate Secretarial Services we cover
                         </h5>
 
                         <ul class="features-list">

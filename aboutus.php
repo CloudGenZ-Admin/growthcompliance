@@ -195,7 +195,7 @@ include 'header.php';
                 </p>
                 <div class="media">
                     <div class="d-flex">
-                        <img src="https://beforeigosolutions.com/wp-content/uploads/2021/12/dummy-profile-pic-300x300-1.png" alt="">
+                        <img src="img\user-logo.jpeg" alt="">
                     </div>
                     <div class="media-body">
                         <h4>Himanshu Unadkat </h4>
@@ -269,19 +269,12 @@ include 'header.php';
                 <p>
                     <b>
                         Devanshi Bhatia
-                    </b>is a Legal & Commercial , Growth Sense Group - the
-                    Vibrant Ecosystem for startups and Co- founder of Growth91 (www.growth91.com) -
-                    The Startup Marketplace. Jimish is an active angel investor and very well connected in
-                    the banking & startup community. In his earlier roles, he was a Senior Director, Asia
-                    Pacific at Buckzy Payments Inc, and President & Regional Head, Transaction Banking &
-                    Digital Banking across Corporate clients for West & South India at Yes Bank. Jimish is a
-                    Master of Commerce from the University of Gujarat and a PGDBA from Symbiosis. He
-                    brings with him over 20 years of experience in Banking across Yes Bank & ICICI Bank
+                    </b>is a Legal & Commercial , Growth Sense Group - Devanshi has extensive knowledge and experience in various areas of law, often specializing in commercial law, corporate law, or other relevant fields. She represents clients in legal matters, providing expert advice, drafting legal documents, and representing them in negotiations and litigation.
                 </p>
 
                 <div class="media">
                     <div class="d-flex">
-                        <img src="https://beforeigosolutions.com/wp-content/uploads/2021/12/dummy-profile-pic-300x300-1.png" alt="">
+                        <img src="img\user-logo.jpeg" alt="user-img">
                     </div>
                     <div class="media-body">
                         <h4>Devanshi Bhatia</h4>
@@ -294,19 +287,12 @@ include 'header.php';
                 <p>
                     <b>
                         Jakshit Suchak
-                    </b>is a Tax Consultant, Growth Sense Group - the
-                    Vibrant Ecosystem for startups and Co- founder of Growth91 (www.growth91.com) -
-                    The Startup Marketplace. Jimish is an active angel investor and very well connected in
-                    the banking & startup community. In his earlier roles, he was a Senior Director, Asia
-                    Pacific at Buckzy Payments Inc, and President & Regional Head, Transaction Banking &
-                    Digital Banking across Corporate clients for West & South India at Yes Bank. Jimish is a
-                    Master of Commerce from the University of Gujarat and a PGDBA from Symbiosis. He
-                    brings with him over 20 years of experience in Banking across Yes Bank & ICICI Bank
+                    </b>is a Tax Consultant, Growth Sense Group - Jakshit has experience in tax obligations by filing accurate and timely tax returns and adhering to applicable laws and regulations. He also deals in tax audits, negotiations with tax authorities, and tax litigation proceedings to resolve disputes and minimize penalties.
                 </p>
 
                 <div class="media">
                     <div class="d-flex">
-                        <img src="https://beforeigosolutions.com/wp-content/uploads/2021/12/dummy-profile-pic-300x300-1.png" alt="">
+                        <img src="img\user-logo.jpeg" alt="user-img">
                     </div>
                     <div class="media-body">
                         <h4>Jakshit Suchak</h4>

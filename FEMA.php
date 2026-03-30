@@ -26,7 +26,7 @@ include 'header.php';
             <div class="col-lg-9">
                 <div class="automobiles_inner pad_left_30">
                     <div class="automobile_sector">
-                        <img class="img-fluid" src="https://assets-global.website-files.com/649862e063e42531f9efa992/65f841e58ff0fdd45518895f_Understanding%20FEMA.png" alt="">
+                        <img class="img-fluid" src="https://studycafe.in/wp-content/uploads/2023/05/Ministry-of-Finance-revises-monetary-limit-for-adjudication-under-FEMA-1999.jpg" alt="">
                         <h3>FEMA</h3>
 
 
@@ -47,7 +47,7 @@ include 'header.php';
 
 
                         <h5>
-                            Under Incorporation of Business we cover
+                              Under FEMA we cover
                         </h5>
 
                         <ul class="features-list">

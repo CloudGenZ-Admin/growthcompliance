@@ -52,7 +52,7 @@ include 'header.php';
 
                         </p>
                         <h5>
-                            Under Matters relating to NCLT we cover
+                            Under Accouting & Taxations we cover
                         </h5>
                         <ul class="features-list">
                             <li>

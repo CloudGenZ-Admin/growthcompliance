@@ -48,7 +48,7 @@ include 'header.php';
                         Overall, RERA advisory services play a crucial role in helping real estate stakeholders navigate the regulatory landscape and ensure compliance with RERA regulations, thereby enhancing transparency and accountability in the real estate sector.
                         </p>
                         <h5>
-                            Under RBI and FEMA Compliances we cover
+                          Under RERA Advisory we cover
                         </h5>
                         <ul class="features-list">
                             <li>

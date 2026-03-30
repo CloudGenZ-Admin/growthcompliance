@@ -35,7 +35,7 @@ include 'header.php';
 
                         </p>
                         <h5>
-                            Under Matters relating to NCLT we cover
+                            Under Legal  we cover
                         </h5>
                         <ul class="features-list">
                             <li>
